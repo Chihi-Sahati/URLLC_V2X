@@ -1,0 +1,7 @@
+algorithm,complexity,time_ms,optimality_mean,optimality_std
+Branch-and-Bound,O(2^(|V|·|K|)),60000.0,100.0,0.0
+SCA,O(N_iter·|V|²·|K|),850.0,91.3,2.4
+Greedy,O(|V|·|K|·log|K|),2.1,72.8,3.1
+MLP Baseline,O(|V|·d²),0.8,81.5,2.8
+GNN Baseline,O(L·|V|²·d),1.2,88.4,2.1
+TLS (Proposed),O(L·|V|²·d_model),0.6,94.7,1.3

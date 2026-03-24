@@ -1,0 +1,203 @@
+{
+  "manuscript_version": "2.0",
+  "repository_version": "2.0",
+  "sync_date": "2026-03-24",
+  "target_journal": "IET Networks",
+  "submission_status": "preparation",
+  "authors": [
+    {
+      "name": "AlHussein A. Al-Sahati",
+      "role": "Corresponding Author",
+      "affiliation": "Military Academy for Security and Strategic Sciences, Benghazi, Libya",
+      "email": "hussein.alagore@gmail.com"
+    },
+    {
+      "name": "Houda Chihi",
+      "role": "Co-Author",
+      "affiliation": "Higher School of Communication of Tunis (Sup'Com), University of Carthage, Ariana, Tunisia",
+      "email": "houda.chihi@supcom.tn"
+    }
+  ],
+  "components": {
+    "abstract": {
+      "manuscript_section": "Abstract",
+      "repo_location": "README.md, docs/abstract.pdf",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "notes": "Abstract text must be identical in both locations"
+    },
+    "equations": {
+      "manuscript_section": "Sections III, IV, V, VI, VII, VIII",
+      "repo_location": "code/**/*.py (docstrings)",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "equation_count": 40,
+      "notes": "Equation numbers referenced in code comments for traceability"
+    },
+    "parameters": {
+      "manuscript_section": "Table I",
+      "repo_location": "code/utils/config.py",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "parameter_count": 15,
+      "notes": "Simulation parameters must match exactly"
+    },
+    "results": {
+      "manuscript_section": "Section IX Tables (Table II)",
+      "repo_location": "simulations/results/*.csv",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "notes": "Performance comparison results"
+    },
+    "authors": {
+      "manuscript_section": "Title Page",
+      "repo_location": "README.md, CITATION.cff",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "notes": "Both authors listed with correct affiliations"
+    },
+    "references": {
+      "manuscript_section": "References",
+      "repo_location": "CITATION.cff",
+      "sync_status": "synced",
+      "last_verified": "2026-03-24",
+      "reference_count": 35,
+      "notes": "IEEE format references"
+    },
+    "author_biographies": {
+      "manuscript_section": "Author Biographies",
+      "repo_location": "N/A (manuscript only)",
+      "sync_status": "not_applicable",
+      "last_verified": "2026-03-24",
+      "notes": "Biographies are manuscript-only content"
+    }
+  },
+  "key_equations": {
+    "finite_blocklength_rate": {
+      "equation_numbers": ["1", "2", "8", "9"],
+      "description": "Achievable rate under finite blocklength constraints",
+      "code_reference": "code/simulation/channel_model.py"
+    },
+    "queue_stability": {
+      "equation_numbers": ["12", "14", "17", "18"],
+      "description": "M/D/1 queue stability and waiting delay",
+      "code_reference": "code/simulation/queue_model.py"
+    },
+    "latency_analysis": {
+      "equation_numbers": ["19", "23", "28", "30"],
+      "description": "End-to-end latency computation",
+      "code_reference": "code/simulation/queue_model.py"
+    },
+    "borell_tis": {
+      "equation_numbers": ["35"],
+      "description": "Borell-TIS reliability bound",
+      "code_reference": "code/optimization/branch_and_bound.py"
+    },
+    "optimization": {
+      "equation_numbers": ["36", "37", "40"],
+      "description": "MINLP formulation and TLS loss function",
+      "code_reference": "code/tls_model/training_pipeline.py"
+    }
+  },
+  "parameter_mapping": {
+    "n_cue": {
+      "manuscript_name": "|V_CUE|",
+      "value_range": [10, 15],
+      "config_variable": "N_CUE"
+    },
+    "n_v2v": {
+      "manuscript_name": "|V_V2V|",
+      "value_range": [5, 10],
+      "config_variable": "N_V2V"
+    },
+    "n_rbs": {
+      "manuscript_name": "|K|",
+      "value_range": [20, 50],
+      "config_variable": "N_RBS"
+    },
+    "rb_bandwidth": {
+      "manuscript_name": "B_RB",
+      "value": 180000,
+      "unit": "Hz",
+      "config_variable": "RB_BANDWIDTH"
+    },
+    "blocklength": {
+      "manuscript_name": "L_block",
+      "value_range": [100, 500],
+      "unit": "channel uses",
+      "config_variable": "BLOCKLENGTH"
+    },
+    "error_prob": {
+      "manuscript_name": "ε",
+      "value": 1e-5,
+      "config_variable": "ERROR_PROBABILITY"
+    },
+    "max_power": {
+      "manuscript_name": "P_v^max",
+      "value": 23,
+      "unit": "dBm",
+      "config_variable": "MAX_TX_POWER_DBM"
+    },
+    "noise_psd": {
+      "manuscript_name": "N₀",
+      "value": -174,
+      "unit": "dBm/Hz",
+      "config_variable": "NOISE_PSD_DBM_HZ"
+    },
+    "local_cpu": {
+      "manuscript_name": "f_v",
+      "value_range": [1e9, 2e9],
+      "unit": "Hz",
+      "config_variable": "LOCAL_CPU_FREQ"
+    },
+    "edge_cpu": {
+      "manuscript_name": "f_edge",
+      "value": 10e9,
+      "unit": "Hz",
+      "config_variable": "EDGE_CPU_FREQ"
+    },
+    "packet_size": {
+      "manuscript_name": "L_v",
+      "value": 500,
+      "unit": "bits",
+      "config_variable": "PACKET_SIZE"
+    },
+    "max_latency": {
+      "manuscript_name": "T_max",
+      "value_range": [0.001, 0.005],
+      "unit": "seconds",
+      "config_variable": "MAX_LATENCY"
+    },
+    "reliability": {
+      "manuscript_name": "δ",
+      "value": 1e-5,
+      "config_variable": "RELIABILITY_DELTA"
+    },
+    "hurst": {
+      "manuscript_name": "H",
+      "value_range": [0.6, 0.8],
+      "config_variable": "HURST_PARAMETER"
+    }
+  },
+  "release_tags": {
+    "v1.0": {
+      "date": "2026-01-15",
+      "description": "Initial release with basic TLS implementation"
+    },
+    "v2.0": {
+      "date": "2026-03-24",
+      "description": "Added co-author, updated for IET Networks submission",
+      "manuscript_compatible": true
+    }
+  },
+  "gitignore_patterns": [
+    "*.docx",
+    "*.pdf",
+    "!docs/abstract.pdf",
+    "*.key",
+    "*.pem",
+    "*.h5",
+    "*.pickle",
+    ".env"
+  ]
+}

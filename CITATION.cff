@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our paper."
+title: "Transformer-Based Learning for Joint Resource Allocation and Computation Offloading in Vehicular URLLC Edge Networks"
+
+authors:
+  - family-names: "Al-Sahati"
+    given-names: "AlHussein A."
+    affiliation: "Military Academy for Security and Strategic Sciences, Benghazi, Libya"
+    email: "hussein.alagore@gmail.com"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    
+  - family-names: "Chihi"
+    given-names: "Houda"
+    affiliation: "Higher School of Communication of Tunis (Sup'Com), University of Carthage, Ariana, Tunisia"
+    email: "houda.chihi@supcom.tn"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+
+version: 2.3.0
+date-released: 2026-03-24
+
+url: "https://github.com/Chihi-Sahati/URLLC_V2X"
+repository-code: "https://github.com/Chihi-Sahati/URLLC_V2X"
+
+contact:
+  - affiliation: "Higher School of Communication of Tunis (Sup'Com), University of Carthage"
+    email: "houda.chihi@supcom.tn"
+    family-names: "Chihi"
+    given-names: "Houda"
+
+license: MIT
+
+abstract: >
+  Ultra-reliable low-latency communications (URLLC) in vehicular edge computing 
+  environments demands stringent end-to-end delay guarantees with reliability 
+  bounds exceeding conventional Shannon-theoretic limits. This paper addresses 
+  the joint optimization of resource block allocation, transmit power control, 
+  and computation offloading decisions for vehicular URLLC users under finite 
+  blocklength information theory constraints. We consider a comprehensive 
+  vehicle-to-everything (V2X) architecture comprising both cellular user 
+  equipment (CUE) vehicles communicating with road-side units and 
+  vehicle-to-vehicle (V2V) pairs utilizing direct device-to-device links. 
+  We formulate a mixed-integer nonlinear programming (MINLP) problem that 
+  captures the fundamental trade-offs between spectral efficiency, queue 
+  stability, and probabilistic latency guarantees via the Borell-TIS 
+  inequality applied to fractional Brownian motion-based jitter models. 
+  The queueing analysis employs M/D/1 models with dimensionally consistent 
+  service rate definitions incorporating deterministic packet sizes. We prove 
+  the NP-hardness of the optimization problem through polynomial-time reduction 
+  from the 0-1 Knapsack problem and characterize the sources of non-convexity 
+  arising from interference-coupled SINR expressions and non-concave finite 
+  blocklength rate functions. A Transformer-based Learned Surrogate (TLS) 
+  framework is proposed to approximate optimal resource allocation policies 
+  with computational complexity amenable to URLLC latency budgets. Extensive 
+  Monte Carlo simulations demonstrate that TLS achieves 94.7% of the optimal 
+  solution quality obtained via branch-and-bound while reducing computation 
+  time by three orders of magnitude, satisfying the sub-millisecond inference 
+  requirement for practical vehicular deployments.
+
+keywords:
+  - "URLLC"
+  - "finite blocklength"
+  - "edge computing"
+  - "resource allocation"
+  - "MINLP"
+  - "transformer-based learning"
+  - "V2X"
+  - "M/D/1 queueing"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Al-Sahati"
+      given-names: "AlHussein A."
+    - family-names: "Chihi"
+      given-names: "Houda"
+  title: "Transformer-Based Learning for Joint Resource Allocation and Computation Offloading in Vehicular URLLC Edge Networks"
+  journal: "IEEE Journal"
+  year: 2026
+  status: "submitted"
